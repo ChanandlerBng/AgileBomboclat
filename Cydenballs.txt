@@ -1,0 +1,32 @@
+Cydenballs
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+Route::get('/new', function () {
+    return view('firstlaravel');
+});
+
+Route::get('/laravel',[UserController::class,'getView']);
+Route::get('/laravel1',[UserController::class,'getView1']);
+
+Route::get('/show',[UserController::class,'showView']);
+Route::get('/show/{username}',[UserController::class,'showViewUser']);
+
+
+
+Route::view('/showuser','userform');
+Route::post('showuser',[UserController::class,'showuser']);
+
+
+
+
+<div>
+    <h1> my first view</h1>
+welcome ,{{$username}}
+
+
+
+
+</div>
